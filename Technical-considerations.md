@@ -12,7 +12,7 @@
 * https://code.google.com/p/google-code-prettify/wiki/GettingStarted
 * http://prismjs.com/
 
-# Jeckl for publishing on github webpages
-
+# Publishing on github webpages and Jeckl
+* https://pages.github.com/
 
 # Contact form
