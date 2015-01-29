@@ -15,4 +15,8 @@
 # Publishing on github webpages and Jeckl
 * https://pages.github.com/
 
+
 # Contact form
+* http://jekyllrb.com/docs/resources/
+* https://getsimpleform.com/
+* http://formspree.io/
