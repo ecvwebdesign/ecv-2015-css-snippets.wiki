@@ -1,4 +1,4 @@
-_Librairie_
+_Framework_
 # Foundation
 ### Framework flexible par Zurb
 
