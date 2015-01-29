@@ -1,5 +1,5 @@
 # Welcome to the ecv-2015-css-snippets wiki!
-## Librairie
+## Librairies
 [CodeMirror](https://github.com/ecvwebdesign/ecv-2015-css-snippets/wiki/Code-Mirror,-styliser-du--code)
 
 ***
